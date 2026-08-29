@@ -16,7 +16,7 @@ This repository contains my internship certificate and related documentation for
 | **Duration** | 10 Weeks |
 | **Period** | January – March 2026 |
 | **Supported By** | Zscaler |
-| **Student ID** | Mukesh |
+| **Student ID** | mukeshcs28-ship-it |
 
 ---
 
